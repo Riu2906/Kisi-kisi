@@ -791,7 +791,7 @@ function startCelebrationSequence(name, kelas) {
   heroThanks.textContent = `HALO, ${name.toUpperCase()} 👋`;
   displayBodyName.textContent = name;
   displayBodyClass.textContent = kelas;
-  proudBadgeText.textContent = `prod of u ${kelas} 🎓✨`;
+  proudBadgeText.textContent = `proud of you, ${name} 🎓✨`;
 
   heroThanks.classList.remove('animate-bounce'); void heroThanks.offsetWidth;
   ['seqLine1','seqLine2','seqLine3','seqLine4'].forEach(id => $(id).classList.remove('visible'));
